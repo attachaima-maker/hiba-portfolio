@@ -1036,6 +1036,77 @@ body.dark-mode .book-card {
 }
 
 
+  
+/* FIX BOOK COVER SIZES AND LAYOUT */
+
+.books-section {
+  padding: 90px 8%;
+  overflow: hidden;
+}
+
+.books-grid {
+  width: 100%;
+  max-width: 1050px;
+  margin: 45px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.book-card {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.book-cover {
+  width: 100%;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  background: var(--lavender);
+  border-radius: 12px;
+}
+
+.book-cover img {
+  display: block !important;
+  width: auto !important;
+  height: 300px !important;
+  max-width: 80% !important;
+  object-fit: contain !important;
+  margin: auto;
+  border-radius: 3px;
+}
+
+.book-info {
+  padding: 25px 5px;
+}
+
+.book-info h3 {
+  font-size: 28px;
+}
+
+.book-description {
+  line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+  .books-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .book-cover {
+    height: 360px;
+  }
+
+  .book-cover img {
+    height: 310px !important;
+  }
+}
+
+
   .band-photo {
     height: 220px;
   }
